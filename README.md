@@ -6,7 +6,7 @@
 
 ## Русский
 
-**Knight Together** — экспериментальный кооперативный мод на двоих для **Hollow Knight**, использующий Steam P2P (через тестовый AppID 480 / Spacewar) для соединения между игроками. Проект и графический установщик (RU/EN) написаны на C# с помощью ИИ.
+**Knight Together** — экспериментальный кооперативный мод на двоих для **Hollow Knight**, использующий Steam P2P (через тестовый AppID 480 / Spacewar) для соединения между игроками. В релиз включены как сам кооперативный плагин, так и анимированный установщик на C# (RU/EN).
 
 > ⚠️ **Дисклеймер:** Проект создан в образовательных и экспериментальных целях. Мод использует стандартный тестовый **AppID 480 (Spacewar)** из библиотеки Steamworks.NET исключительно для работы P2P-сети и оверлея приглашений Steam, так как в оригинальной игре нет мультиплеера.
 
@@ -21,7 +21,7 @@
 * Установленный на ПК тестовый клиент **Spacewar** (обычно устанавливается автоматически, либо запускается через `Win + R` → `steam://install/480`).
 
 ### Как установить и играть
-1. Скачайте последний релиз (`KnightTogether-1.0.3-Hallownest-Animated-RU-EN.exe`) во вкладке **[Releases](https://github.com)**.
+1. Скачайте последний релиз (`KnightTogether-1.0.3.exe`) во вкладке **[Releases](https://github.com)**.
 2. Закройте Hollow Knight, если игра запущена.
 3. Запустите установщик от имени администратора (если игра находится в системной папке).
 4. Нажмите **Обзор (Browse)** и укажите путь к `hollow_knight.exe` (установщик попытается найти его автоматически).
@@ -41,7 +41,7 @@
 
 ## English
 
-**Knight Together** is an experimental two-player co-op mod for **Hollow Knight** that uses Steam P2P networking (via Steamworks test AppID 480 / Spacewar) to connect players. Both the co-op plugin and the animated C# installer (RU/EN) were created with the assistance of AI.
+**Knight Together** is an experimental two-player co-op mod for **Hollow Knight** that uses Steam P2P networking (via Steamworks test AppID 480 / Spacewar) to connect players. Both the co-op plugin and the animated C# installer (RU/EN) are included in the release.
 
 > ⚠️ **Disclaimer:** This project was created for educational and experimental purposes. It utilizes the standard Steamworks SDK test **AppID 480 (Spacewar)** solely for P2P matchmaking and Steam friend invites, as the base game does not include native multiplayer.
 
@@ -56,7 +56,7 @@
 * **Spacewar** installed in Steam (press `Win + R` and run `steam://install/480` if needed).
 
 ### Installation & Usage
-1. Download `KnightTogether-1.0.3-Hallownest-Animated-RU-EN.exe` from the **[Releases](https://github.com)** page.
+1. Download `KnightTogether-1.0.3.exe` from the **[Releases](https://github.com)** page.
 2. Make sure Hollow Knight is closed.
 3. Run the installer and click **Browse** to select your `hollow_knight.exe` file.
 4. Click **Install**.
