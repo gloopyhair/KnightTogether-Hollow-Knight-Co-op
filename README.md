@@ -6,67 +6,88 @@
 
 ## Русский
 
-**Knight Together** — экспериментальный кооперативный мод на двоих для **Hollow Knight**, использующий Steam P2P (через тестовый AppID 480 / Spacewar) для соединения между игроками. В релиз включены как сам кооперативный плагин, так и анимированный установщик на C# (RU/EN).
+**Knight Together** — кооперативный мод на двоих для **Hollow Knight** (сборка **1.5.12620**), работающий на базе официального **Hollow Knight Modding API v78** и использующий **Steam P2P** (через тестовый AppID 480 / Spacewar) для соединения между игроками.
 
-> ⚠️ **Дисклеймер:** Проект создан в образовательных и экспериментальных целях. Мод использует стандартный тестовый **AppID 480 (Spacewar)** из библиотеки Steamworks.NET исключительно для работы P2P-сети и оверлея приглашений Steam, так как в оригинальной игре нет мультиплеера.
+Мод поставляется вместе с автономным анимированным графическим установщиком на C# (поддерживает русский и английский языки), который выполняет полную установку в один клик без необходимости вручную настраивать загрузчики и библиотеки.
 
-### Особенности
-* **Простая офлайн-установка:** Графический установщик автоматически ставит загрузчик **BepInEx 5.4.23.6**, **Steamworks.NET** и сам плагин `KnightTogether.dll`, проверяя контрольные суммы SHA-256 и создавая резервные копии при обновлении.
-* **Подключение через друзей в Steam:** Не требует Hamachi, Radmin VPN или настройки проброса портов.
-* **Двуязычный интерфейс:** Установщик поддерживает русский и английский языки (`Ctrl + L`).
+> ⚠️ **Примечание:** Проект является экспериментальной любительской модификацией. Мод использует стандартный тестовый **AppID 480 (Spacewar)** из библиотеки Steamworks.NET исключительно для работы P2P-сети и оверлея приглашений Steam, так как в оригинальной игре отсутствует встроенный мультиплеер.
 
-### Требования
-* **Hollow Knight** версии **1.5.12620** (Windows x64). На других сборках мод может работать нестабильно.
+### Основные возможности
+* **Работа на базе Modding API v78:** Мод больше не использует BepInEx — плагин устанавливается как нативный мод в стандартную директорию `hollow_knight_Data\Managed\Mods\KnightTogether\`.
+* **Полностью автономная установка (Offline Setup):** Установщик уже содержит все необходимые компоненты (`Modding API v78`, `Steamworks.NET 2025.165.0`, `KnightOverlay.exe` и `KnightTogether.dll`) и проверяет целостность каждого архива по контрольным суммам SHA-256.
+* **Подключение через друзей в Steam:** Приглашайте напарника прямо через оверлей Steam (`Shift + Tab`). Не требуются Radmin VPN, Hamachi или проброс портов.
+* **Автоматические резервные копии и откат (Restore):** Перед заменой оригинальных библиотек игры (`Assembly-CSharp.dll` и `TeamCherry.Localization.dll`) установщик сохраняет их в папку `KT-backup`. Если вы ранее пользовались старой версией мода на BepInEx, программа предложит автоматически перенести её в резерв и перейти на Modding API. В любой момент можно нажать кнопку **«Откат» (Restore)** в окне установщика, чтобы вернуть игру в исходное состояние.
+* **Двуязычный интерфейс и горячие клавиши:** Мгновенное переключение между русским и английским языками (`Ctrl + L`), управление анимацией фона (`Ctrl + M`) и быстрый выбор файла игры (`Ctrl + O`).
+
+### Системные требования
+* **Hollow Knight** сборки **1.5.12620** (Windows x64) или предустановленный **Modding API v78**. На других версиях игры оригинальные файлы останутся нетронутыми во избежание поломок.
 * Установленный и запущенный клиент **Steam**.
-* Установленный на ПК тестовый клиент **Spacewar** (обычно устанавливается автоматически, либо запускается через `Win + R` → `steam://install/480`).
+* Установленный в библиотеке Steam тестовый клиент **Spacewar** (если он не установлен, нажмите `Win + R` и выполните команду `steam://install/480`).
+* **.NET Framework 4.x** (встроен в Windows 10 и Windows 11).
 
-### Как установить и играть
-1. Скачайте последний релиз (`KnightTogether-1.0.3.exe`) во вкладке **[Releases](https://github.com)**.
-2. Закройте Hollow Knight, если игра запущена.
-3. Запустите установщик от имени администратора (если игра находится в системной папке).
-4. Нажмите **Обзор (Browse)** и укажите путь к `hollow_knight.exe` (установщик попытается найти его автоматически).
-5. Нажмите **Установить (Install)**.
-6. Убедитесь, что **Steam запущен**, запустите игру, загрузите сохранение и нажмите **`Shift + Tab`**, чтобы пригласить друга через оверлей Steam.
+### Пошаговая инструкция по установке и запуску
+1. Скачайте актуальный установщик **`KnightTogether-1.0.4.0-ModdingAPI-RU-EN.exe`** во вкладке **[Releases](https://github.com)**.
+2. Убедитесь, что **Hollow Knight** и процесс `KnightOverlay.exe` закрыты.
+3. Запустите установщик (при необходимости — от имени администратора, если игра расположена в защищённой системной папке).
+4. Установщик попытается автоматически найти папку с игрой. Если путь не определился, нажмите **«Обзор…» (Browse…)** и укажите файл **`hollow_knight.exe`**.
+5. Нажмите **«Установить» (Install)** и подтвердите создание резервной копии.
+6. Запустите **Steam** (и убедитесь, что вы в сети).
+7. Запустите **Hollow Knight**, загрузите сохранение и нажмите **`Shift + Tab`**, чтобы пригласить друга в игру через оверлей Steam.
 
-*Примечание: мод необходимо установить на компьютеры обоих игроков.*
+*Важно: мод должен быть установлен на компьютерах обоих игроков.*
 
-### Безопасность и антивирусы
-Поскольку `.exe` инсталлятор не имеет платной цифровой подписи, **Windows SmartScreen** или антивирус могут показать стандартное предупреждение о неизвестном издателе. Исходный код полностью открыт в папке `src/`. Вы также можете самостоятельно проверить релизный файл через [VirusTotal](https://virustotal.com).
+### Обновление, восстановление и удаление
+* **Восстановление (Repair):** Если какие-то файлы мода или оверлея были случайно удалены, повторно запустите установщик и нажмите **«Восстановить» (Repair)** — программа проверит и вернёт недостающие компоненты.
+* **Полный откат (Restore):** Чтобы удалить мод и вернуть оригинальные файлы игры до установки 1.0.4, откройте установщик, укажите папку с игрой и нажмите кнопку **«Откат» (Restore)**. Текущие файлы мода при этом аккуратно переедут в архивную папку `KT-backup` с отметкой даты и времени.
 
-### Используемые сторонние компоненты
-* [BepInEx 5.4.23.6](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) (LGPL-2.1)
-* [Steamworks.NET](https://github.com/rlabrecque/Steamworks.NET/releases/tag/2025.165.0) (MIT)
+### Срабатывание антивирусов и Windows SmartScreen
+Поскольку `.exe` установщик является любительским проектом без платной цифровой подписи, **Windows Defender SmartScreen** может показать стандартное предупреждение о неизвестном издателе при первом запуске. Вы всегда можете проверить релизный файл на **[VirusTotal](https://virustotal.com)** перед запуском.
+
+### Лицензии и сторонние компоненты
+* [Hollow Knight Modding API v78](https://github.com/hk-modding/api/releases/tag/1.5.12620-78)
+* [Steamworks.NET 2025.165.0](https://github.com/rlabrecque/Steamworks.NET/releases/tag/2025.165.0) (MIT License)
 
 ---
 
 ## English
 
-**Knight Together** is an experimental two-player co-op mod for **Hollow Knight** that uses Steam P2P networking (via Steamworks test AppID 480 / Spacewar) to connect players. Both the co-op plugin and the animated C# installer (RU/EN) are included in the release.
+**Knight Together** is a two-player co-op mod for **Hollow Knight** (build **1.5.12620**) powered by the official **Hollow Knight Modding API v78** and **Steam P2P** networking (via Steamworks test AppID 480 / Spacewar).
 
-> ⚠️ **Disclaimer:** This project was created for educational and experimental purposes. It utilizes the standard Steamworks SDK test **AppID 480 (Spacewar)** solely for P2P matchmaking and Steam friend invites, as the base game does not include native multiplayer.
+The mod ships with a standalone animated C# GUI installer (supporting English and Russian) that handles the entire setup offline in one click—no manual loader configuration required.
 
-### Features
-* **One-Click Offline Setup:** The GUI installer automatically deploys **BepInEx 5.4.23.6**, **Steamworks.NET**, and `KnightTogether.dll` with SHA-256 integrity checks and automatic backups.
-* **Steam Overlay Invites:** No need for Radmin VPN, Hamachi, or port forwarding.
-* **Bilingual Installer:** Supports English and Russian (`Ctrl + L`).
+> ⚠️ **Note:** This is an experimental fan-made modification. It utilizes the standard Steamworks SDK test **AppID 480 (Spacewar)** solely for P2P matchmaking and Steam friend invites, as the base game does not include native multiplayer.
+
+### Key Features
+* **Powered by Modding API v78:** No longer relies on BepInEx. The plugin deploys natively into `hollow_knight_Data\Managed\Mods\KnightTogether\`.
+* **100% Offline Setup:** All required dependencies (`Modding API v78`, `Steamworks.NET 2025.165.0`, `KnightOverlay.exe`, and `KnightTogether.dll`) are bundled inside the installer and verified via SHA-256 checksums before extraction.
+* **Steam Overlay Invites:** Invite your friend directly through the Steam overlay (`Shift + Tab`)—no Hamachi, Radmin VPN, or port forwarding needed.
+* **Automatic Backups & One-Click Rollback:** Before replacing original game assemblies (`Assembly-CSharp.dll` and `TeamCherry.Localization.dll`), the installer backs them up into `KT-backup`. If you are upgrading from an older BepInEx version, the installer automatically migrates legacy files into a backup folder. You can click **Restore** at any time to revert your game files.
+* **Bilingual UI & Shortcuts:** Switch between English and Russian on the fly (`Ctrl + L`), toggle background animations (`Ctrl + M`), or browse for your game executable (`Ctrl + O`).
 
 ### Requirements
-* **Hollow Knight** build **1.5.12620** (Windows x64). Other builds may not be compatible.
+* **Hollow Knight** build **1.5.12620** (Windows x64) or an existing **Modding API v78** installation. Original files are left untouched if an incompatible build is detected.
 * Running **Steam** client.
-* **Spacewar** installed in Steam (press `Win + R` and run `steam://install/480` if needed).
+* **Spacewar** installed in Steam (if missing, press `Win + R` and run `steam://install/480`).
+* **.NET Framework 4.x** (pre-installed on Windows 10 / 11).
 
 ### Installation & Usage
-1. Download `KnightTogether-1.0.3.exe` from the **[Releases](https://github.com)** page.
-2. Make sure Hollow Knight is closed.
-3. Run the installer and click **Browse** to select your `hollow_knight.exe` file.
-4. Click **Install**.
-5. With **Steam running**, launch the game, load a save file, and press **`Shift + Tab`** to invite your friend via the Steam overlay.
+1. Download **`KnightTogether-1.0.4.0-ModdingAPI-RU-EN.exe`** from the **[Releases](https://github.com)** tab.
+2. Make sure **Hollow Knight** and `KnightOverlay.exe` are completely closed.
+3. Run the installer (run as Administrator if your game is located in a protected system directory).
+4. The installer will attempt to auto-detect your game folder. If not found, click **Browse…** and select **`hollow_knight.exe`**.
+5. Click **Install** and confirm the backup prompt.
+6. Make sure **Steam** is running and you are online.
+7. Launch **Hollow Knight**, load a save file, and press **`Shift + Tab`** to invite your friend via the Steam overlay.
 
 *Note: Both players must have the mod installed.*
 
-### Antivirus False Positives
-Because the `.exe` installer is unsigned, Windows Defender SmartScreen may flag it as an unrecognized app. The full C# source code is available in `src/` for inspection, and you can verify the release binary on [VirusTotal](https://virustotal.com).
+### Repair & Rollback
+* **Repair:** If any mod or overlay files go missing, run the installer again and click **Repair** to restore them.
+* **Restore (Uninstall):** To roll back your game files to their pre-1.0.4 state, open the installer, select your game folder, and click **Restore**. Current mod files will be safely archived into a dated `KT-backup` folder.
 
-### Third-Party Credits
-* [BepInEx 5.4.23.6](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) (LGPL-2.1)
-* [Steamworks.NET](https://github.com/rlabrecque/Steamworks.NET/releases/tag/2025.165.0) (MIT)
+### Windows SmartScreen Notice
+Because this `.exe` installer is an unsigned community release, Windows Defender SmartScreen may display an "Unrecognized app" warning on first launch. You can inspect and verify the binary on **[VirusTotal](https://virustotal.com)** at any time.
+
+### Third-Party Credits & Licenses
+* [Hollow Knight Modding API v78](https://github.com/hk-modding/api/releases/tag/1.5.12620-78)
+* [Steamworks.NET 2025.165.0](https://github.com/rlabrecque/Steamworks.NET/releases/tag/2025.165.0) (MIT License)
