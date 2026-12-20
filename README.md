@@ -34,7 +34,7 @@
 Поскольку `.exe` инсталлятор не имеет платной цифровой подписи, **Windows SmartScreen** или антивирус могут показать стандартное предупреждение о неизвестном издателе. Исходный код полностью открыт в папке `src/`. Вы также можете самостоятельно проверить релизный файл через [VirusTotal](https://virustotal.com).
 
 ### Используемые сторонние компоненты
-* [BepInEx 5.4.23.6](https://github.com) (LGPL-2.1)
+* [BepInEx 5.4.23.6](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) (LGPL-2.1)
 * [Steamworks.NET](https://github.com) (MIT)
 
 ---
@@ -68,5 +68,5 @@
 Because the `.exe` installer is unsigned, Windows Defender SmartScreen may flag it as an unrecognized app. The full C# source code is available in `src/` for inspection, and you can verify the release binary on [VirusTotal](https://virustotal.com).
 
 ### Third-Party Credits
-* [BepInEx 5.4.23.6](https://github.com) (LGPL-2.1)
+* [BepInEx 5.4.23.6](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) (LGPL-2.1)
 * [Steamworks.NET](https://github.com) (MIT)
