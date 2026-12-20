@@ -26,7 +26,7 @@
 * **.NET Framework 4.x** (встроен в Windows 10 и Windows 11).
 
 ### Пошаговая инструкция по установке и запуску
-1. Скачайте актуальный установщик **`KnightTogether-1.0.4.0-ModdingAPI-RU-EN.exe`** во вкладке **[Releases](https://github.com)**.
+1. Скачайте актуальный установщик **`KnightTogether-1.0.4.0-ModdingAPI-RU-EN.exe`** во вкладке **[Releases](https://github.com/gloopyhair/KnightTogether-Hollow-Knight-Co-op/releases/tag/v1.0.4.0)**.
 2. Убедитесь, что **Hollow Knight** и процесс `KnightOverlay.exe` закрыты.
 3. Запустите установщик (при необходимости — от имени администратора, если игра расположена в защищённой системной папке).
 4. Установщик попытается автоматически найти папку с игрой. Если путь не определился, нажмите **«Обзор…» (Browse…)** и укажите файл **`hollow_knight.exe`**.
@@ -71,7 +71,7 @@ The mod ships with a standalone animated C# GUI installer (supporting English an
 * **.NET Framework 4.x** (pre-installed on Windows 10 / 11).
 
 ### Installation & Usage
-1. Download **`KnightTogether-1.0.4.0-ModdingAPI-RU-EN.exe`** from the **[Releases](https://github.com)** tab.
+1. Download **`KnightTogether-1.0.4.0-ModdingAPI-RU-EN.exe`** from the **[Releases](https://github.com/gloopyhair/KnightTogether-Hollow-Knight-Co-op/releases/tag/v1.0.4.0)** tab.
 2. Make sure **Hollow Knight** and `KnightOverlay.exe` are completely closed.
 3. Run the installer (run as Administrator if your game is located in a protected system directory).
 4. The installer will attempt to auto-detect your game folder. If not found, click **Browse…** and select **`hollow_knight.exe`**.
