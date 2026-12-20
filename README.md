@@ -35,7 +35,7 @@
 
 ### Используемые сторонние компоненты
 * [BepInEx 5.4.23.6](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) (LGPL-2.1)
-* [Steamworks.NET](https://github.com) (MIT)
+* [Steamworks.NET](https://github.com/rlabrecque/Steamworks.NET/releases/tag/2025.165.0) (MIT)
 
 ---
 
@@ -69,4 +69,4 @@ Because the `.exe` installer is unsigned, Windows Defender SmartScreen may flag 
 
 ### Third-Party Credits
 * [BepInEx 5.4.23.6](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) (LGPL-2.1)
-* [Steamworks.NET](https://github.com) (MIT)
+* [Steamworks.NET](https://github.com/rlabrecque/Steamworks.NET/releases/tag/2025.165.0) (MIT)
