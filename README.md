@@ -4,6 +4,9 @@
 
 ---
 
+https://github.com/user-attachments/assets/ba9c37ce-6c27-4c8b-bf96-7ae78dd6be35
+
+
 ## Русский
 
 **Knight Together** — кооперативный мод на двоих для **Hollow Knight** (сборка **1.5.12620**), работающий на базе официального **Hollow Knight Modding API v78** и использующий **Steam P2P** (через тестовый AppID 480 / Spacewar) для соединения между игроками.
